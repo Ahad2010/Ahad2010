@@ -153,7 +153,7 @@ A full-fledged **school management SaaS platform** built on the MERN stack, serv
 
 ---
 
-## 🤝 Let's Build Something Great Together
+## 🤝 Let's Build Something Together
 
 <div align="center">
 
