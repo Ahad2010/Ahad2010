@@ -73,7 +73,7 @@ I'm **Ahad Noor**, a **Full-Stack Developer** based in **Bahawalpur, Pakistan** 
 
 ## 🚀 Featured Projects
 
-### 🤖 NexusAI — AI Chatbot Platform
+### 🤖 NexusAI — AI Chatbot 
 
 An AI-powered conversational platform built with the **MERN stack** and the **OpenAI API**. Features personalized user greetings, voice-to-text input, smart prompt suggestions, and streaming real-time responses for natural conversations.
 
