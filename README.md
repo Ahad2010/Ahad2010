@@ -97,7 +97,7 @@ A premium watch e-commerce experience with an editorial-style UI, curated produc
 
 ---
 
-### 🏢 Xeven Studio — Software Agency Website
+### 🏢 Xeven Studio —  
 
 A corporate website for a software agency serving clients in **Pakistan, UAE, KSA, and the USA**. Built with Next.js for SEO performance, featuring service pages, case studies, and contact-driven lead generation.
 
